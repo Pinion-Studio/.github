@@ -1,99 +1,40 @@
-# GrayStar
+# PINION studio
+> ## [English](https://github.com/Pinion-Studio/.github/blob/main/README_en.md)|[日本語](https://github.com/Pinion-Studio/.github/blob/main/README_jp.md)
+![](1000300806_1797432850330.jpg)
+_图片暂时省略，等画出来了再加_
+## 简述
+### 齿轮咬合，枢纽转动
+**Pinion** - 单颗齿轮什么都驱动不了，但齿轮与齿轮咬合，整台设备才转起来。我们是那个让所有部件咬合在一起的核心齿轮——枢纽，万界的交汇之处，任何人都可以观测甚至加入我们
 
-灰星 — 灰星のスタジオ  
-*A place for games, AI, and the things in between.*
+一个处于不断探索中的企划，同时也是组织内成员组建的游戏工作室(透露一下，游戏后续会在这里开源)，平时也会写一些奇奇怪怪的项目
+## 主要工作
+### 孤注一掷般的编织
+目前没有什么固定的路线，有时会写一些我们很需要的东西——当然，在完善之前不公开，~~省的写的太烂丢人现眼~~
+## 成员
+### 意识的边界，就是存在的边界
+> **鉛尘詩 织**
+[GitHub](https://github.com/Source-Flow-SEI-I)
 
----
+一名热爱游戏的高中生，也是一名独立游戏开发者，~~同时也是头脑一热决定创建Pinion组织与同名工作室的人~~
+主力语言:C/C++
+![](1000300782_1797520255551.jpg)
 
-![GrayStar](https://raw.githubusercontent.com/S-I-H-P/we/main/6.jpg)
+> **灰牌357**
+[GitHub](https://github.com/Huipai357)
 
----
+鉛尘詩 织的同学，也是他最好的朋友，热衷探索未知领域，~~就是人有点懒~~
+正在学习编程ing……
+![](1000311284_1797520345749.png)
+## 总结
+### 存在于此，存续于此
+这个企划目前没有太明确的路线
+欢迎大家的观测、讨论甚至加入
 
-## Concept / コンセプト / 概念
-
-> *灰星の下で、私たちは動き出す*  
-> *在灰星之下，我们继续前行*  
-> *Under GrayStar, we begin*
-
-- 不定义边界。不做明确分类。只记录和实验——游戏、AI、奇怪的代码、还没想清楚在做什么的项目。灰星不是一个类型，是一个方向：向未知延伸，向未开发探索。
-- 明確な境界線も、明確な分類もない。ただひたすら記録と実験を続ける――ゲーム、AI、奇妙なコード、目的がまだはっきりしないプロジェクトなど。グレイ・スターはカテゴリーではなく、方向性を示すもの――未知の領域へと広がり、未踏の地を探求する。
-- No defined boundaries. No explicit categorization. Just recording and experimenting—games, AI, strange code, projects whose purpose isn't yet clear. Gray Star isn't a category, but a direction: extending into the unknown, exploring the unexplored.
-
-> 愛を諦めない！
-> 
-> 不愿放弃爱！
-> 
-> Won't give up love！
-> 
-> — 機械の声(香椎モイミ)
-
----
-
-## Members / メンバー / 人员
-
-### SEI-I(Source-Flow-SEI-I) — 星ヰ(せいい) ⭐
-
-> *ゲームと奇想天外なプロジェクト*  
-> *游戏 · 杂项开发 · 奇想天外*  
-> *ヰ組の観測者*
-
-- 热爱游戏的人，也是ヰ组观测者。涉猎广泛，从代码到设计到任何能想到或想不到的方向。不做限制，只做实验。
-- ゲーム愛好家であり、「ヰ組」グループ（観察者グループ）のメンバー。プログラミングからデザイン、想像できるものから想像できないものまで、幅広い興味を持つ。制限はなく、ただひたすら実験あるのみ。
-- A game enthusiast, and also a member of the "ISEKAIJOUCHO" group's observation team. With broad interests, from code to design to anything imaginable or unimaginable. No limitations, just experimentation.
-
+_谢谢你可以读到这里_
+_（彩蛋：这个名字经历了 HUB LAB → Gimbal → Pinion 的漫长旅程，最终定名原因——"图标右半部分明明是齿轮"）_
 <div align="center">
-  <img src="https://raw.githubusercontent.com/S-I-H-P/we/main/4.jpg" width="220" style="border-radius:8px">
-  <img src="https://raw.githubusercontent.com/S-I-H-P/we/main/5.jpg" width="220" style="border-radius:8px">
+
+*©  Pinion Studio*
+*Game & Art & Unknown*
+
 </div>
-ヰ世界情緒！
-
----
-
-### huuipai357 — 灰牌357 ♟️
-
-> *AI探索 · C言語学習中 · 会長厨*  
-> *AI research · learning C · president stan*  
-> *蔚蓝档案の日常を背負って*
-
-- 正在学习C语言，想要探索AI的边界。也是一位会长厨——带着蔚蓝档案的日常，走向更远的地方。
-- 現在C言語を学習中で、AIの可能性を探求したいと考えています。また、協会の会長のファンでもあり、ブルーアーカイブスの日常業務をさらに広い視野で捉えています。
-- Currently learning C programming, hoping to explore the boundaries of AI. Also a fan of the association's president—taking the daily life of Blue Archives to further afield.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/S-I-H-P/we/main/1.jpg" width="220" style="border-radius:8px">
-  <img src="https://raw.githubusercontent.com/S-I-H-P/we/main/2.jpg" width="220" style="border-radius:8px">
-</div>
-
----
-
-
-*(製作中 — 灰星はまだ始まっていない)*
-
----
-
-## Notes / 注記 / 注记
-
-- 这个企划没有明确的路线图。
-- 每个企划都会在不同的地方开始，在不同的地方结束。
-- 如果你看到了什么有趣的东西，欢迎来观察、询问、甚至加入。
-- 如果没有看到任何东西——这也很正常。
-
-- このプロジェクトには固定されたロードマップはありません。
-- プロジェクトの開始地点と終了地点はそれぞれ異なります。
-- 何か興味深いものを見つけたら、遠慮なく観察したり、質問したり、参加したりしてください。
-- 何も見つからなくても、それは全く問題ありません。- このプロジェクトには固定されたロードマップはありません。
-
-- This project doesn't have a fixed roadmap.
-- Every project starts and ends in a different place.
-- If you see anything interesting, feel free to observe, ask questions, or even join in.
-- If you don't see anything—that's perfectly normal.- This project doesn't have a fixed roadmap.
-
----
-
-> *灰星の下で、私たちは動き出す*  
-> *在灰星之下，我们继续前行*  
-> *Under GrayStar, we keep moving forward*
-
----
-
-© 2026 S-I-H-P · GrayStar Studio
